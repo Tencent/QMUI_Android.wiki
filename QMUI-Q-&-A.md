@@ -17,5 +17,9 @@ configurations.all {
 }
 ```
 
+### 3. 能不能不使用 QMUI 提供的 Theme
 
+因为 QMUI 里的很多控件都依赖 theme，所以要求 AppTheme 的 parent 是 QMUI.Compat(或QMUI，不推荐)。使用这 2 个 theme 本质上是为了给 QMUI 自定义的 attr 赋值。
+
+如果你有使用自己主题的需求，目前可以使用你自己的主题，然后将 qmui_themes_compat.xml 文件中的 <style name="QMUI.Compat"></style> 里的 item 拷到自己的主题中，以保证依赖 theme 的控件能正常工作。
 
