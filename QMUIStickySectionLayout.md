@@ -7,7 +7,7 @@
 
 ### 1. 通过 XML 或 Java 代码构造 `QMUIStickySectionLayout` 实例：
 
-```
+```xml
 <com.qmuiteam.qmui.widget.section.QMUIStickySectionLayout
   android:id="@+id/section_layout"
   android:layout_width="match_parent"
@@ -18,7 +18,7 @@
 
 这个组件需要使用者提供量个数据 model : Section Header, Section Item。 它们都需要实现 `QMUISection.Model` 这个接口：
 
-```
+```Java
 public interface Model<T> {
     /**
      * 组件会通过 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil) 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。
