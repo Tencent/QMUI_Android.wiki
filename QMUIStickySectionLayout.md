@@ -21,7 +21,7 @@
 ```
 public interface Model<T> {
     /**
-     * 组件会通过 DiffUtil 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。
+     * 组件会通过 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil) 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。
      * 这不是必须的，如果调用者能够保证每次 QMUIStickySectionAdapter#setData 的数据的内存值不相同，那么内部就不需要备份这些数据了。
      * 备份数据不会用于渲染，所以只需要 clone 用于 diff 的 字段
      *
@@ -46,7 +46,9 @@ public interface Model<T> {
 }
 
 ```
-在 QMUIDemo 中，提供了 [`SectionHeader`](https://github.com/Tencent/QMUI_Android/blob/master/qmuidemo/src/main/java/com/qmuiteam/qmuidemo/model/SectionHeader.java) 和 [`SectionItem`](https://github.com/Tencent/QMUI_Android/blob/master/qmuidemo/src/main/java/com/qmuiteam/qmuidemo/model/SectionItem.java) 的示例，可点击查看。
+`QMUISection.Model` 的接口 `isSameItem` 与 `isSameContent` 的概念都来源于 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil)， 如果对 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil) 还不了解的话， 可以去官网查看与学习。
+
+在 QMUIDemo 中，提供了 [`SectionHeader`](https://github.com/Tencent/QMUI_Android/blob/master/qmuidemo/src/main/java/com/qmuiteam/qmuidemo/model/SectionHeader.java) 和 [`SectionItem`](https://github.com/Tencent/QMUI_Android/blob/master/qmuidemo/src/main/java/com/qmuiteam/qmuidemo/model/SectionItem.java) 的示例，可点击查看。 
 
 在准备好这两个 model 后，我们就可以构建 adapter 需要用到的 `QMUISection<H, T>` 了, 其中 H、T 就是之前准备的 SectionHeader 和 SectionItem。
 
@@ -122,7 +124,7 @@ public class QDGridSectionAdapter extends QMUIDefaultStickySectionAdapter<Sectio
 
 准备好 Adapter 后， 我们通过`QMUIStickySectionAdapter#setData(@Nullable List<QMUISection<H, T>> data, boolean onlyMutateState)` 将数据传递给 adapter。 它需要提供两个参数， 第一个参数就是就是一个 `QMUISection` 的列表结构，前面我们已经准备好了， 第二个参数存在的原因在 QMUISection.Model 里也提及到了，这里再着重强调一下：
 
-**组件会通过 DiffUtil 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。如果你能确保下一次 setData 时section 列表中的 SectionHeader 和 SectionItem 不会引用同一份数据，那么你可以传递 onlyMutateState 为 true 以优化性能 **
+**组件会通过 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil) 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。如果你能确保下一次 setData 时section 列表中的 SectionHeader 和 SectionItem 不会引用同一份数据，那么你可以传递 onlyMutateState 为 true 以优化性能 **
 
 在组件内部，onlyMutateState 的作用是：
 
@@ -167,16 +169,14 @@ mAdapter.setCallback(new QMUIStickySectionAdapter.Callback<SectionHeader, Sectio
 });
 ```
 
-如果你想要 stickyHeader 的效果，那么你必须调用 `QMUIStickySectionLayout#setAdapterWithStickyDecoration` 来设置 adapter：
+通过 `QMUIStickySectionLayout#setAdapter` 来设置 adapter, 如果你不想要 stickyHeader 效果，可以将第二个参数设为 false:
 
 ```
-mSectionLayout.setAdapterWithStickyDecoration(mAdapter);
-```
+// 带有 stickyHeader 效果
+mSectionLayout.setAdapter(mAdapter);
 
-如果你不想要 stickyHeader 的效果，则调用`QMUIStickySectionLayout#setAdapterWithoutStickyDecoration`：
-
-```
-mSectionLayout.setAdapterWithoutStickyDecoration(mAdapter)
+// 无 stickyHeader 效果
+mSectionLayout.setAdapter(mAdapter, false);
 ```
 
 如果你使用 `GridLayoutManager`,  那么你需要通过 `GridLayoutManager#setSpanSizeLookup` 设置 SectionHeader 等独占一行：
