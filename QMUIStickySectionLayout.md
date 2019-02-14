@@ -124,7 +124,7 @@ public class QDGridSectionAdapter extends QMUIDefaultStickySectionAdapter<Sectio
 
 准备好 Adapter 后， 我们通过`QMUIStickySectionAdapter#setData(@Nullable List<QMUISection<H, T>> data, boolean onlyMutateState)` 将数据传递给 adapter。 它需要提供两个参数， 第一个参数就是就是一个 `QMUISection` 的列表结构，前面我们已经准备好了， 第二个参数存在的原因在 QMUISection.Model 里也提及到了，这里再着重强调一下：
 
-**组件会通过 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil) 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。如果你能确保下一次 setData 时section 列表中的 SectionHeader 和 SectionItem 不会引用同一份数据，那么你可以传递 onlyMutateState 为 true 以优化性能 **
+**组件会通过 [DiffUtil](https://developer.android.com/reference/android/support/v7/util/DiffUtil) 去驱动数据更新以保留 item 动画，那么组件就需要备份当前数据用于下一次数据 diff。如果你能确保下一次 setData 时section 列表中的 SectionHeader 和 SectionItem 不会引用同一份数据，那么你可以传递 onlyMutateState 为 true 以优化性能**
 
 在组件内部，onlyMutateState 的作用是：
 
