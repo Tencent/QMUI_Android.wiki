@@ -54,7 +54,7 @@ public interface Model<T> {
 
 QMUIDemo 示例：
 
-```
+```Java
 private QMUISection<SectionHeader, SectionItem> createSection(String headerText, boolean isFold) {
     SectionHeader header = new SectionHeader(headerText);
     ArrayList<SectionItem> contents = new ArrayList<>();
@@ -73,7 +73,7 @@ private QMUISection<SectionHeader, SectionItem> createSection(String headerText,
 
 `QMUIStickySectionLayout` 的 adapter 需要 继承自 `QMUIStickySectionAdapter`, 如果没有自定义 ViewHolder 的需求，那么可以直接继承自 `QMUIDefaultStickySectionAdapter` 以简化业务代码
 
-```
+```Java
 public class QDGridSectionAdapter extends QMUIDefaultStickySectionAdapter<SectionHeader, SectionItem> {
 
     @NonNull
@@ -137,7 +137,7 @@ public class QDGridSectionAdapter extends QMUIDefaultStickySectionAdapter<Sectio
 
 通过 `QMUIStickySectionAdapter#setCallback`，使用者可以接收到 loadMore 事件以及 item 点击/长按事件。 并且通过 `ViewHolder.isForStickyHeader` 可以判断是否是 stickyHeader
 
-```
+```Java
 mAdapter.setCallback(new QMUIStickySectionAdapter.Callback<SectionHeader, SectionItem>() {
     @Override
     public void loadMore(final QMUISection<SectionHeader, SectionItem> section, final boolean loadMoreBefore) {
@@ -171,7 +171,7 @@ mAdapter.setCallback(new QMUIStickySectionAdapter.Callback<SectionHeader, Sectio
 
 通过 `QMUIStickySectionLayout#setAdapter` 来设置 adapter, 如果你不想要 stickyHeader 效果，可以将第二个参数设为 false:
 
-```
+```Java
 // 带有 stickyHeader 效果
 mSectionLayout.setAdapter(mAdapter);
 
@@ -181,7 +181,7 @@ mSectionLayout.setAdapter(mAdapter, false);
 
 如果你使用 `GridLayoutManager`,  那么你需要通过 `GridLayoutManager#setSpanSizeLookup` 设置 SectionHeader 等独占一行：
 
-```
+```Java
 final GridLayoutManager layoutManager = new GridLayoutManager(getContext(), 3);
 layoutManager.setSpanSizeLookup(new GridLayoutManager.SpanSizeLookup() {
     @Override
@@ -207,7 +207,7 @@ return layoutManager;
 
 那么我们如何根据 position 找到 我们期望的 item 呢？ 首先，组件根据 sectionIndex 找到它是 List<QMUISection> 中的第几个 section, 然后根据 itemIndex 找到它是 section 中 itemList 的第几个，这样就完成了一个基本的一维到二维的映射。 但是如何找到 SectionHeader、SectionLoading 的位置呢？ 数组下标永远是大于等于0的值，所以负数就成了我们的扩展空间，因此我们规定 SectionHeader 的 itemIndex 为 -2， loadingBefore 的 itemIndex 为 -3， loadingAfter 的 itemIndex 为 -4。
 
-```
+```Java
 public static final int ITEM_INDEX_UNKNOWN = -1;
 public static final int ITEM_INDEX_SECTION_HEADER = -2;
 public static final int ITEM_INDEX_LOAD_BEFORE = -3;
@@ -218,7 +218,7 @@ public static final int ITEM_INDEX_LOAD_AFTER = -4;
 
 知道了 index 这一概念，那我们来看看 `QMUIStickySectionAdapter` 提供的一些有用的接口：
 
-```
+```Java
 // 根据 position 获取 sectionIndex
 int getSectionIndex(int position);
 
@@ -248,7 +248,7 @@ int findCustomPosition(int sectionIndex, int customItemIndex, boolean unFoldTarg
 
 折叠展开是基础功能，而业务上也经常需要我们滚动特定的 section header 或 section item。 因此组件也提供了这几个功能的支持。
 
-```
+```Java
 // 切换折叠状态，scrollToTop 决定是否要将展开的 section 滚动到顶部去
 void toggleFold(int position, boolean scrollToTop)
 
@@ -287,7 +287,7 @@ void scrollToSectionItem(@Nullable QMUISection<H, T> targetSection, @NonNull T t
 
 ### 1. 在 Adapter 里重写 `createDiffCallback` 返回自定义的 `QMUISectionDiffCallback`:
 
-```
+```Java
 @Override
 protected QMUISectionDiffCallback<SectionHeader, SectionItem> createDiffCallback(
         List<QMUISection<SectionHeader, SectionItem>> lastData,
@@ -345,7 +345,7 @@ QMUISectionDiffCallback 提供了四个钩子函数，用于使用者来添加�
 
 ### 2. 在 Adapter 里重写 `getCustomItemViewType` 做多 viewType 处理
 
-```
+```Java
 @Override
 protected int getCustomItemViewType(int itemIndex, int position) {
     if (itemIndex == ITEM_INDEX_LIST_HEADER) {
