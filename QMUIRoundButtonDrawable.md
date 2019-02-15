@@ -80,7 +80,7 @@
 |qmui_borderWidth|边框宽度|
 |qmui_radiusTopLeft|左上角圆角大小|
 |qmui_radiusTopRight|右上角圆角大小|
-|qmui_radiusBottomRight|左下角角圆角大小|
+|qmui_radiusBottomRight|左下角圆角大小|
 |qmui_radiusBottomRight|右下角圆角大小|
 |qmui_radius|四个角的圆角大小<br>注意：若使用 radiusTopLeft、qmui_radiusTopRight、qmui_radiusBottomRight、qmui_radiusBottomRight 指定了某一个角的圆角大小且其值大于0，则该属性无效|
 |qmui_isRadiusAdjustBounds|是否根据宿主 View 的大小自适应圆角<br>注意：若使用 radiusTopLeft、qmui_radiusTopRight、qmui_radiusBottomRight、qmui_radiusBottomRight、qmui_radius 指定了某一个角或所有角的圆角大小且其值大于0，则该属性无效|
