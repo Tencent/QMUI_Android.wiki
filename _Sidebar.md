@@ -2,6 +2,9 @@
 
 - [QMUIStickySectionLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIStickySectionLayout)
 - [QMUITopBar](https://github.com/Tencent/QMUI_Android/wiki/QMUITopBar)
+- [QMUITopBarLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUITopBarLayout)
+- [QMUIRoundButton](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButton)
+- [QMUIRoundButtonDrawable](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButtonDrawable)
 
 ## 全局配置
 

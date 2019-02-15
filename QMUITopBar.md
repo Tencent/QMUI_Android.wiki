@@ -30,7 +30,7 @@
 |qmui_topbar_text_btn_color_state_list|左右文字按钮的颜色|
 |qmui_topbar_text_btn_text_size|左右文字按钮的字号大小|
 
-各个属性的默认样式配置见 [qmui_style_widget.xml](https://github.com/Tencent/QMUI_Android/blob/9dca4dc9a506d2e9c47f185464daa28529b83d57/qmui/src/main/res/values/qmui_style_widget.xml#L85)
+各个属性的默认样式配置见 [qmui_style_widget.xml](https://github.com/Tencent/QMUI_Android/blob/master/qmui/src/main/res/values/qmui_style_widget.xml#L85)
 
 ### 全局配置组件样式的示例
 
@@ -59,6 +59,10 @@
 |setCenterView(View view)|设置自定义 View 到 TopBar 中间|
 |removeAllLeftViews()、removeAllRightViews()|移除 TopBar 左右所有的 View|
 |removeCenterViewAndTitleView()|移除 TopBar 的 centerView 和 titleView|
-|setBackgroundAlpha(int alpha)|设置背景透明度|
+|setBackgroundAlpha(int alpha)|设置背景透明度(包括分割线，因为分割线依附于背景 Drawable)|
 |setBackgroundDividerEnabled(boolean enabled)|设置底部分隔线的显示/隐藏|
 |computeAndSetBackgroundAlpha(int currentOffset, int alphaBeginOffset, int alphaTargetOffset)|根据传入的三个值(当前值、初始值、最终值)计算决定 TopBar 的背景透明度|
+
+### 相关类
+
+- [QMUITopBarLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUITopBarLayout)
