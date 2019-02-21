@@ -50,7 +50,7 @@ QMUI 提供了几种常见的对话框 Builder。
 
 ### 消息类型对话框
 
-<img src="./images/QMUIDialog_message.png" width="33%" />
+<img src="./images/QMUIDialog_message.png" width="446" />
 
 - 类: `QMUIDialog.MessageDialogBuilder`
 
@@ -83,7 +83,7 @@ new QMUIDialog.MessageDialogBuilder(getActivity())
 
 ### 带 CheckBox 的消息确认框
 
-![](./images/QMUIDialog_checkboxmessage.png)
+<img src="./images/QMUIDialog_checkboxmessage.png" width="446" />
 
 - 类: `QMUIDialog.CheckBoxMessageDialogBuilder`'
 
@@ -119,7 +119,7 @@ new QMUIDialog.CheckBoxMessageDialogBuilder(getActivity())
 
 ### 带输入框的对话框
 
-![](./images/QMUIDialog_edittext.png)
+<img src="./images/QMUIDialog_edittext.png" width="446" />
 
 - 类: `QMUIDialog.EditTextDialogBuilder`'
 
@@ -161,7 +161,7 @@ builder.setTitle("标题")
 
 ### 菜单类型的对话框
 
-![](./images/QMUIDialog_menu.png)
+<img src="./images/QMUIDialog_menu.png" width="446" />
 
 - 类: `QMUIDialog.MenuDialogBuilder`'
 
@@ -189,7 +189,7 @@ new QMUIDialog.MenuDialogBuilder(getActivity())
 
 ### 单选菜单类型的对话框
 
-![](./images/QMUIDialog_checkablemenu.png)
+<img src="./images/QMUIDialog_checkablemenu.png" width="446" />
 
 - 类: `QMUIDialog.CheckableDialogBuilder`'
 
@@ -227,7 +227,7 @@ builder.setTitle("请选择")
 
 ### 多选选菜单类型的对话框
 
-![](./images/QMUIDialog_multicheckablemenu.png)
+<img src="./images/QMUIDialog_multicheckablemenu.png" width="446" />
 
 - 类: `QMUIDialog.MultiCheckableDialogBuilder`'
 
