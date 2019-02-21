@@ -5,6 +5,7 @@
 - [QMUITopBarLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUITopBarLayout)
 - [QMUIRoundButton](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButton)
 - [QMUIRoundButtonDrawable](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButtonDrawable)
+- [QMUIDialog](https://github.com/Tencent/QMUI_Android/wiki/QMUIDialog)
 
 ## 全局配置
 
