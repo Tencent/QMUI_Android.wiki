@@ -9,6 +9,7 @@
 - [QMUIAlphaViewHelper](https://github.com/Tencent/QMUI_Android/wiki/QMUIAlphaViewHelper)
 - [QMUIDialog](https://github.com/Tencent/QMUI_Android/wiki/QMUIDialog)
 - [QMUIEmptyView](https://github.com/Tencent/QMUI_Android/wiki/QMUIEmptyView)
+- [QMUIFloatLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIFloatLayout)
 
 ## 全局配置
 
