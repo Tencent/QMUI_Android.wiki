@@ -8,6 +8,7 @@
 - [QMUI alpha widgets](https://github.com/Tencent/QMUI_Android/wiki/QMUI-alpha-widgets)
 - [QMUIAlphaViewHelper](https://github.com/Tencent/QMUI_Android/wiki/QMUIAlphaViewHelper)
 - [QMUIDialog](https://github.com/Tencent/QMUI_Android/wiki/QMUIDialog)
+- [QMUIEmptyView](https://github.com/Tencent/QMUI_Android/wiki/QMUIEmptyView)
 
 ## 全局配置
 
