@@ -50,7 +50,7 @@ QMUI 提供了几种常见的对话框 Builder。
 
 ### 消息类型对话框
 
-<img src="./images/QMUIDialog_message.png" width="446" />
+<img src="./images/QMUIDialog_message.png" width="540" />
 
 - 类: `QMUIDialog.MessageDialogBuilder`
 
