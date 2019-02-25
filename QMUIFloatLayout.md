@@ -2,7 +2,7 @@
 
 ### 效果图
 
-<img src="./images/QMUIFloatLayout.png" width="720" />
+<img src="./images/QMUIFloatLayout.png" width="540" />
 
 ### xml 属性
 
