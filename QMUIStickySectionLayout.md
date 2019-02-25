@@ -1,7 +1,7 @@
 `QMUIStickySectionLayout` 用于解决两个需求场景：
 
 1. 可折叠展开的 section 列表（list/grid）
-2. 类似 ios 一样可以在列表（list/grid）滚动过程中悬浮（sticky）当前的 section header
+2. 类似 iOS 一样可以在列表（list/grid）滚动过程中悬浮（sticky）当前的 section header
 
 # 使用
 
@@ -16,7 +16,7 @@
 
 ### 2. 准备好数据模型
 
-这个组件需要使用者提供量个数据 model : Section Header, Section Item。 它们都需要实现 `QMUISection.Model` 这个接口：
+这个组件需要使用者提供两个数据 model: Section Header, Section Item。 它们都需要实现 `QMUISection.Model` 这个接口：
 
 ```Java
 public interface Model<T> {

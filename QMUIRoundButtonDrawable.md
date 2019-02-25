@@ -9,9 +9,9 @@
 |setIsRadiusAdjustBounds(boolean isRadiusAdjustBounds)|设置圆角大小是否自动适应为宿主 View 的宽高两者最小者的一半(`Math.min(width, height)/2`)|
 |fromAttributeSet(Context context, AttributeSet attrs, int defStyleAttr)|根据 View 的 xml 属性创建一个 QMUIRoundButtonDrawable 实例(见下文)|
 
-### 通过 View 的 xml 属性构造 `QMUIRoundButtonDrawable`
+### 通过 View 的 xml 属性构造 `QMUIRoundButtonDrawable`，使 View 支持圆角功能
 
-通过静态方法 `QMUIRoundButtonDrawable.fromAttributeSet(Context context, AttributeSet attrs, int defStyleAttr)` 方法可以创建一个 `QMUIRoundButtonDrawable`。使用该方法可以使任何 View 支持描边、圆角背景。
+通过静态方法 `QMUIRoundButtonDrawable.fromAttributeSet(Context context, AttributeSet attrs, int defStyleAttr)` 方法可以创建一个 `QMUIRoundButtonDrawable`，将该 Drawable 设置给 View 作为背景，可使 View 支持圆角。
 
 1. 在 View 的构造函数中调用 `QMUIRoundButtonDrawable.fromAttributeSet(Context context, AttributeSet attrs, int defStyleAttr)` 方法生成 drawable，并作为自己的 background。如:
     ```
@@ -38,7 +38,7 @@
         }
     }
     ```
-2. 在 attrs.xml 中以该 View 为 `name` 定义属性，如:
+2. 在 attrs.xml 中定义 <declare-styleable>，将该 View 的 className 作为 `name` 属性的值，如:
     ```
     <declare-styleable name="QMUIRoundFrameLayout">
         <attr name="qmui_backgroundColor"/>
@@ -59,11 +59,6 @@
         android:layout_height="wrap_content"
         app:qmui_backgroundColor="@color/qmui_config_color_red"
         app:qmui_isRadiusAdjustBounds="true">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="test" />
 
     </com.qmuiteam.qmui.widget.roundwidget.QMUIRoundFrameLayout>
     ```
@@ -92,7 +87,4 @@
 
 ### 相关类
 
-- [QMUIRoundButton](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButton)
-- [QMUIRoundFrameLayout](https://github.com/Tencent/QMUI_Android/blob/master/qmui/src/main/java/com/qmuiteam/qmui/widget/roundwidget/QMUIRoundFrameLayout.java)
-- [QMUIRoundLinearLayout](https://github.com/Tencent/QMUI_Android/blob/master/qmui/src/main/java/com/qmuiteam/qmui/widget/roundwidget/QMUIRoundFrameLayout.java)
-- [QMUIRoundRelativeLayout](https://github.com/Tencent/QMUI_Android/blob/master/qmui/src/main/java/com/qmuiteam/qmui/widget/roundwidget/QMUIRoundFrameLayout.java)
+- [QMUI round widgets](https://github.com/Tencent/QMUI_Android/wiki/QMUI-round-widgets)

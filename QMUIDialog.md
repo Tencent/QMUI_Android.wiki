@@ -225,7 +225,7 @@ builder.setTitle("请选择")
 ```
 
 
-### 多选选菜单类型的对话框
+### 多选菜单类型的对话框
 
 <img src="./images/QMUIDialog_multicheckablemenu.png" width="446" />
 

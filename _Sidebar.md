@@ -3,8 +3,10 @@
 - [QMUIStickySectionLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIStickySectionLayout)
 - [QMUITopBar](https://github.com/Tencent/QMUI_Android/wiki/QMUITopBar)
 - [QMUITopBarLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUITopBarLayout)
-- [QMUIRoundButton](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButton)
+- [QMUI round widgets](https://github.com/Tencent/QMUI_Android/wiki/QMUI-round-widgets)
 - [QMUIRoundButtonDrawable](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButtonDrawable)
+- [QMUI alpha widgets](https://github.com/Tencent/QMUI_Android/wiki/QMUI-alpha-widgets)
+- [QMUIAlphaViewHelper](https://github.com/Tencent/QMUI_Android/wiki/QMUIAlphaViewHelper)
 - [QMUIDialog](https://github.com/Tencent/QMUI_Android/wiki/QMUIDialog)
 
 ## 全局配置
