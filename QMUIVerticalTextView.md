@@ -2,7 +2,7 @@
 
 ### 效果图
 
-<img src="./images/QMUIVerticalTextView.png" width="378" />
+<img src="./images/QMUIVerticalTextView.png" width="250" />
 
 ### 主要方法
 

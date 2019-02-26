@@ -10,6 +10,7 @@
 - [QMUIDialog](https://github.com/Tencent/QMUI_Android/wiki/QMUIDialog)
 - [QMUIEmptyView](https://github.com/Tencent/QMUI_Android/wiki/QMUIEmptyView)
 - [QMUIFloatLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIFloatLayout)
+- [QMUIVerticalTextView](https://github.com/Tencent/QMUI_Android/wiki/QMUIVerticalTextView)
 
 ## 全局配置
 
