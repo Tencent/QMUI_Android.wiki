@@ -195,7 +195,7 @@ return layoutManager;
 
 # 关于 index
 
-在使用 `QMUIStickySectionLayout` 时，我们经常会遇到 index 相关术语，这与 `QMUIStickySectionLayout` 的实现相关，很多功能的实现斗鱼 index 息息相关。
+在使用 `QMUIStickySectionLayout` 时，我们经常会遇到 index 相关术语，这与 `QMUIStickySectionLayout` 的实现相关，很多功能的实现都与 index 息息相关。
 
 我们都知道，RecyclerView.Adapter 需要的数据是一维结构的，而我们传递的是二维结构的数据，那么组件内部就需要将其转换为一份一维数据结构。 
 `QMUIStickySectionLayout` 采用了两份 index 的方式来构建这个一维结构，并且可以便捷的访问到原本的二维结构。 两份 index 都是 `SparseIntArray` 的数据结构
