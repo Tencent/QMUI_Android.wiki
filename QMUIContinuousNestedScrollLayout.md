@@ -115,7 +115,7 @@ public interface IQMUIContinuousNestedBottomView extends IQMUIContinuousNestedSc
 
 ### 触发 scroll
 
-`QMUIContinuousNestedScrollLayout` 支持一下scroll 行为：
+`QMUIContinuousNestedScrollLayout` 支持以下scroll 行为：
 
 | 方法                                 | 描述                                     |
 | :----------------------------------- | :--------------------------------------- |
