@@ -1,4 +1,4 @@
-QMUI版本要求: v1.3.1+
+QMUI版本要求: v1.3.2+
 
 `QMUIContinuousNestedScrollLayout`，用于连接两个上下滚动的容器，使他们能够连续滚动。例如一个 `WebView` 用于显示网页内容， 一个 `RecyclerView` 用于显示评论。 在 QMUI 里， 把上面的滚动容器叫 `TopView`, 把下面的滚动容器叫 `BottomView`。
 
