@@ -8,7 +8,7 @@ Android 10 提供了 Dark Mode 适配提供的 API：
 2. 在 `configChange` 里加入了 `uiMode`，因而我们可以通过 `onConfigurationChanged` 来监听夜间模式的打开和关闭，从而做一些自定义的处理。
 3. css 支持 `prefers-color-scheme` 媒体查询，从而支持 Webview 内容的夜间模式切换。
 
-夜间模式只是配置的一种，其设计思路痛横竖屏旋转等走相同的方案：
+夜间模式只是配置的一种，其设计思路同横竖屏旋转等走相同的方案：
 
 1. Android 官方团队认为 UI 应该是需要时创建，并且可以随意销毁重建的，因此在默认情况下，夜间模式切换后， `Activity` 是会被销毁而后重建的，这样重新从资源文件夹里按当前配置而实现夜间模式，这就是第一个 API 存在的意义了。
 2. 而某些场景，例如视频播放，我们可能要自定义做一些处理，那我们就可以通过配置 `configChanges`, 不销毁 `Activity` 而走 `onConfigurationChanged` 通知，完全由业务方接管， 这便是第二个 API 存在的意义了。
@@ -23,7 +23,7 @@ Android 10 提供了 Dark Mode 适配提供的 API：
 4. `QMUISkinLayoutInflaterFactory`: 用于支持 xml 换肤配置项解析。
 5. `IQMUISkinDispatchInterceptor`: `View` 可以通过实现它，来拦截 skin 更改的派发。
 6. `IQMUISkinHandlerView`: `View` 可以通过实现它，来完全自定义不同 skin 的处理。
-7. `IQMUISkinDefaultAttrProvider`: `View` 可以通过实现它， 提供 `View` 默认的默认换肤配置，从组建层面提供换肤支持。
+7. `IQMUISkinDefaultAttrProvider`: `View` 可以通过实现它， 提供 `View` 默认的默认换肤配置，从组件层面提供换肤支持。
 
 # QMUI 换肤流程
 
