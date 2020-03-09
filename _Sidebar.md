@@ -1,4 +1,4 @@
-## 组件文档
+## UI组件
 
 - [QMUIContinuousNestedScrollLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIContinuousNestedScrollLayout)
 - [QMUIStickySectionLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIStickySectionLayout)
@@ -7,15 +7,19 @@
 - [QMUI round widgets](https://github.com/Tencent/QMUI_Android/wiki/QMUI-round-widgets)
 - [QMUIRoundButtonDrawable](https://github.com/Tencent/QMUI_Android/wiki/QMUIRoundButtonDrawable)
 - [QMUI alpha widgets](https://github.com/Tencent/QMUI_Android/wiki/QMUI-alpha-widgets)
-- [QMUIAlphaViewHelper](https://github.com/Tencent/QMUI_Android/wiki/QMUIAlphaViewHelper)
 - [QMUIDialog](https://github.com/Tencent/QMUI_Android/wiki/QMUIDialog)
 - [QMUIEmptyView](https://github.com/Tencent/QMUI_Android/wiki/QMUIEmptyView)
 - [QMUIFloatLayout](https://github.com/Tencent/QMUI_Android/wiki/QMUIFloatLayout)
 - [QMUIVerticalTextView](https://github.com/Tencent/QMUI_Android/wiki/QMUIVerticalTextView)
 
-## 全局配置
+## Utils
 
-- [组件的全局配置](https://github.com/Tencent/QMUI_Android/wiki/%E7%BB%84%E4%BB%B6%E7%9A%84%E5%85%A8%E5%B1%80%E9%85%8D%E7%BD%AE%E4%B8%8E%E7%89%B9%E6%AE%8A%E5%A4%84%E7%90%86)
+- [QMUIAlphaViewHelper](https://github.com/Tencent/QMUI_Android/wiki/QMUIAlphaViewHelper)
+
+## 功能组件
+
+- [组件的全局配置与特殊处理](https://github.com/Tencent/QMUI_Android/wiki/%E7%BB%84%E4%BB%B6%E7%9A%84%E5%85%A8%E5%B1%80%E9%85%8D%E7%BD%AE%E4%B8%8E%E7%89%B9%E6%AE%8A%E5%A4%84%E7%90%86)
+- [QMUI 换肤](https://github.com/Tencent/QMUI_Android/wiki/QMUI-%E6%8D%A2%E8%82%A4)
 
 ## 其他帮助
 
